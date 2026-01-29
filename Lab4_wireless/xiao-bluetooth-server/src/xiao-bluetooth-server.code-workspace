@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "xiao-bluetooth-server",
+			"path": ".."
+		},
+		{
+			"name": "xiao-bluetooth-client",
+			"path": "../../xiao-bluetooth-client"
+		}
+	],
+	"settings": {}
+}
