@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "TECHIN514_Lab5_PowerManagement",
+			"path": "../../../PlatformIO/Projects/TECHIN514_Lab5_PowerManagement"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
